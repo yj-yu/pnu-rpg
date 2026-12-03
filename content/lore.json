@@ -90,5 +90,147 @@
    "t": "기숙사에서 내려가는 길은 편한데 돌아오는 길이 문제예요.",
    "en": "Walking down from the dorm is easy. Coming back up is the issue."
   }
+ ],
+ "seasons": [
+  {
+   "id": "term",
+   "months": [
+    3,
+    9
+   ],
+   "icon": "🎒",
+   "t": "개강 주간",
+   "en": "First week of term",
+   "hint": "대학본부 앞 공지 게시판 훑어보기",
+   "hintEn": "Skim the notice board in front of the University Headquarters",
+   "rx": "대학본부",
+   "xp": 40,
+   "say": "개강하자마자 오르막을 다시 오르니 방학 동안 다리가 쉬었던 게 느껴져요.",
+   "sayEn": "Climbing the hill again on day one, my legs can tell they rested all break."
+  },
+  {
+   "id": "bloom",
+   "months": [
+    4
+   ],
+   "icon": "🌸",
+   "t": "봄 새벽뜰",
+   "en": "Spring on Saebyeokddeul",
+   "hint": "새벽뜰 잔디 지나 인문관 앞까지 산책하기",
+   "hintEn": "Stroll across the Saebyeokddeul lawn to the Humanities Hall",
+   "rx": "인문관",
+   "xp": 50,
+   "say": "봄이면 새벽뜰 잔디에 돗자리가 하나둘 늘어나요.",
+   "sayEn": "In spring, picnic mats start popping up on the Saebyeokddeul lawn."
+  },
+  {
+   "id": "mid",
+   "months": [
+    4,
+    10
+   ],
+   "icon": "📝",
+   "t": "중간고사",
+   "en": "Midterms",
+   "hint": "새벽벌도서관 자리 잡으러 아침 일찍 올라가기",
+   "hintEn": "Head up early to claim a seat at Saebyeokbeol Library",
+   "rx": "새벽벌도서관",
+   "xp": 60,
+   "say": "중간고사 주간엔 마을버스도 도서관 앞에서 제일 많이 내려요.",
+   "sayEn": "During midterms, the village bus drops most people right at the library."
+  },
+  {
+   "id": "fest",
+   "months": [
+    5
+   ],
+   "icon": "🎉",
+   "t": "축제 주간",
+   "en": "Festival week",
+   "hint": "학생회관 쪽 부스 구경하고 간식 하나 사기",
+   "hintEn": "Browse the booths by the Student Union and grab a snack",
+   "rx": "학생회관|금정회관|문창회관|샛벌회관",
+   "xp": 70,
+   "say": "축제 주간엔 오르막도 사람에 밀려 저절로 올라가요.",
+   "sayEn": "In festival week, the crowd practically carries you up the hill."
+  },
+  {
+   "id": "final",
+   "months": [
+    6,
+    12
+   ],
+   "icon": "📚",
+   "t": "기말고사",
+   "en": "Finals",
+   "hint": "중앙도서관 계단 끝까지 올라가 열람실 들어가기",
+   "hintEn": "Climb all the stairs and settle into a Central Library reading room",
+   "rx": "중앙도서관",
+   "xp": 70,
+   "say": "기말 끝나는 날까지 제 생활 반경은 도서관이랑 식당뿐이에요.",
+   "sayEn": "Until finals end, my whole world is the library and the cafeteria."
+  },
+  {
+   "id": "summer",
+   "months": [
+    7,
+    8
+   ],
+   "icon": "☀️",
+   "t": "여름방학",
+   "en": "Summer break",
+   "hint": "기숙사 들러 방학 짐 정리 돕기",
+   "hintEn": "Stop by the dorms and help pack for break",
+   "rx": "효원재|웅비관|자유관",
+   "xp": 40,
+   "say": "여름 금정산 매미 소리는 알람보다 일찍 울려요.",
+   "sayEn": "The cicadas on Geumjeongsan go off earlier than any alarm in summer."
+  },
+  {
+   "id": "buma",
+   "months": [
+    10
+   ],
+   "icon": "🕯️",
+   "t": "부마민주항쟁 기념일",
+   "en": "Bu-Ma Democratic Uprising anniversary",
+   "hint": "10.16기념관 앞에서 1979년 가을 이야기 읽어 보기",
+   "hintEn": "Read about autumn 1979 in front of the 10.16 Memorial Hall",
+   "rx": "10\\.16기념관",
+   "xp": 60,
+   "say": "10월 16일이 다가오면 기념관 앞을 지날 때 걸음이 느려져요.",
+   "sayEn": "As October 16 gets close, I always slow down passing the memorial hall."
+  },
+  {
+   "id": "leaves",
+   "months": [
+    11
+   ],
+   "icon": "🍁",
+   "t": "금정산 단풍",
+   "en": "Autumn colors on Geumjeongsan",
+   "hint": "단풍 든 산 바라보며 예술관 쪽 언덕 오르기",
+   "hintEn": "Climb toward the Arts Building with the red mountain in view",
+   "rx": "예술관",
+   "xp": 50,
+   "say": "11월엔 캠퍼스 뒤 산이 통째로 빨갛게 물들어요.",
+   "sayEn": "In November the whole mountain behind campus turns red."
+  },
+  {
+   "id": "winter",
+   "months": [
+    1,
+    2
+   ],
+   "icon": "🎓",
+   "t": "겨울방학과 졸업",
+   "en": "Winter break and graduation",
+   "hint": "학생회관에서 졸업 가운 대여 줄 구경하기",
+   "hintEn": "Check out the gown rental line at the Student Union",
+   "rx": "^학생회관$",
+   "xp": 50,
+   "say": "졸업 사진은 꼭 인문관 앞에서 찍고 싶어요. 오르막은 마지막이니까요.",
+   "sayEn": "I want my graduation photo in front of the Humanities Hall. It's the last climb, after all."
+  }
  ]
 }
