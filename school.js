@@ -210,3 +210,5 @@ window.SCHOOL.shuttle = Object.assign({ name: ["금정7 마을버스", "Geumjeon
   ["arts", "예술관", "Arts Building", "예술관", null, 3.5],
   ["gym", "경암체육관", "Kyungam Gymnasium", "경암체육관", null, 3.5]
 ] }, window.SCHOOL.shuttle || {});
+// 지역 메뉴(학식 버프 메뉴에 더해짐): [한국어, English, 아이콘, 속도 배수, 초]
+window.SCHOOL.menu = [["돼지국밥", "Pork and rice soup", "🍲", 1.14, 190], ["밀면", "Busan wheat noodles", "🍜", 1.18, 100]];
