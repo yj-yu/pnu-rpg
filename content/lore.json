@@ -1,0 +1,94 @@
+{
+ "note": "학교마다 다른 걷는 사람 대사. talk은 아무 데서나, near는 rx에 맞는 건물이 120m 안에 있을 때. 공개 자료 바탕, 실존 인물 이름 금지.",
+ "talk": [
+  {
+   "t": "정문에서 안쪽으로 갈수록 오르막이에요. 다리가 학번만큼 튼튼해져요.",
+   "en": "The farther in from the main gate, the steeper it gets. My legs grow stronger every year."
+  },
+  {
+   "t": "7번 마을버스 없으면 위쪽 건물 수업은 매번 지각일 거예요.",
+   "en": "Without village bus No. 7, I'd be late for every class up the hill."
+  },
+  {
+   "t": "부산대역에서 걸어오면 금방이에요. 문제는 학교 안 오르막이죠.",
+   "en": "It's a short walk from Pusan Nat'l Univ. Station. The real problem is the hill inside."
+  },
+  {
+   "t": "뒤로 보이는 산이 금정산이에요. 주말엔 등산복 입은 분들이 캠퍼스를 지나가요.",
+   "en": "That mountain behind us is Geumjeongsan. Hikers pass through campus on weekends."
+  },
+  {
+   "t": "새벽벌이 학교 별칭 효원을 우리말로 푼 거래요. 이름이 예뻐요.",
+   "en": "Saebyeokbeol is the native Korean take on the school's nickname, Hyowon. Pretty name."
+  },
+  {
+   "t": "새벽뜰 잔디에 누워 있으면 수업 종이 안 들리는 척하고 싶어요.",
+   "en": "Lying on the Saebyeokddeul lawn, I want to pretend I can't hear the class bell."
+  },
+  {
+   "t": "마스코트 산지니 인형 하나 사고 싶어요. 독수리인데 귀여워요.",
+   "en": "I want a Sanjini plush. It's an eagle, but it's cute."
+  },
+  {
+   "t": "정문 앞 부대앞 거리는 옷 구경하다 보면 시간이 순삭이에요.",
+   "en": "Browsing clothes on the street outside the gate makes time disappear."
+  },
+  {
+   "t": "교훈이 진리, 자유, 봉사래요. 오늘은 자유에 좀 더 기울어 있어요.",
+   "en": "The motto is truth, freedom, service. Today I'm leaning toward freedom."
+  },
+  {
+   "t": "부대신문 새 호 나왔더라고요. 학교 소식은 거기서 제일 먼저 봐요.",
+   "en": "The new issue of the campus paper is out. That's where I see school news first."
+  },
+  {
+   "t": "여기 도서관이 여섯 곳이래요. 그래도 시험 기간엔 자리가 모자라요.",
+   "en": "There are six libraries here. Still not enough seats during exams."
+  },
+  {
+   "t": "바다 도시 학교인데 캠퍼스는 산에 있어요. 그게 부산다워요.",
+   "en": "A school in a sea city, yet the campus is on a mountain. Very Busan."
+  },
+  {
+   "t": "비 오는 날 오르막 계단은 조심해요. 저 어제 미끄러질 뻔했어요.",
+   "en": "Watch the hill stairs when it rains. I almost slipped yesterday."
+  }
+ ],
+ "near": [
+  {
+   "rx": "인문관",
+   "t": "인문관은 원래 본관이었대요. 등록문화재라서 건물 앞에서 괜히 자세를 고쳐요.",
+   "en": "The Humanities Hall used to be the main building. It's a registered heritage site, so I stand up straighter here."
+  },
+  {
+   "rx": "10\\.16기념관",
+   "t": "10.16기념관 이름은 1979년 가을 학생들이 일어난 날에서 왔어요.",
+   "en": "The 10.16 Memorial Hall is named for the autumn day in 1979 when students rose up."
+  },
+  {
+   "rx": "새벽벌도서관",
+   "t": "새벽벌도서관은 시험 기간이면 아침부터 자리 전쟁이에요.",
+   "en": "At Saebyeokbeol Library the seat battle starts at dawn during exams."
+  },
+  {
+   "rx": "중앙도서관",
+   "t": "중앙도서관 계단 오르면 운동한 셈 쳐요.",
+   "en": "Climbing the Central Library stairs counts as my workout."
+  },
+  {
+   "rx": "대학본부",
+   "t": "대학본부가 원래 대운동장 자리에 섰대요. 운동장은 어디로 갔을까요.",
+   "en": "They say the University Headquarters stands where the main field used to be. Where did the field go?"
+  },
+  {
+   "rx": "학생회관|금정회관|문창회관|샛벌회관",
+   "t": "점심시간 학생 식당 줄은 오르막보다 길어요.",
+   "en": "The lunch line at the student cafeteria is longer than the hill."
+  },
+  {
+   "rx": "효원재|웅비관|자유관",
+   "t": "기숙사에서 내려가는 길은 편한데 돌아오는 길이 문제예요.",
+   "en": "Walking down from the dorm is easy. Coming back up is the issue."
+  }
+ ]
+}
