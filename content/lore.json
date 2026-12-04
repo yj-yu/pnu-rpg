@@ -52,6 +52,22 @@
   {
    "t": "비 오는 날 오르막 계단은 조심해요. 저 어제 미끄러질 뻔했어요.",
    "en": "Watch the hill stairs when it rains. I almost slipped yesterday."
+  },
+  {
+   "t": "온천천 따라 걸으면 동래까지 금방이에요. 봄엔 벚꽃이 터널처럼 피어요.",
+   "en": "Follow Oncheoncheon and you're in Dongnae in no time. In spring the cherry blossoms make a tunnel."
+  },
+  {
+   "t": "주말에 바다 보고 싶으면 지하철 타고 광안리까지 가요. 캠퍼스는 산인데 바다는 가까워요.",
+   "en": "When I want the sea on weekends I take the subway to Gwangalli. Campus is on a mountain, but the sea's close."
+  },
+  {
+   "t": "사직구장 가는 날은 친구들이 다 같은 색 옷을 입고 와요. 응원가는 저절로 외워져요.",
+   "en": "On days we go to Sajik Stadium everyone shows up in the same colors. You learn the cheer songs without trying."
+  },
+  {
+   "t": "겨울에도 부산은 눈이 거의 안 와요. 눈 오는 날엔 오르막이 미끄러워서 다들 조심조심 걸어요.",
+   "en": "Busan barely gets snow, even in winter. On the rare snowy day everyone tiptoes down the slopes."
   }
  ],
  "near": [
@@ -89,6 +105,66 @@
    "rx": "효원재|웅비관|자유관",
    "t": "기숙사에서 내려가는 길은 편한데 돌아오는 길이 문제예요.",
    "en": "Walking down from the dorm is easy. Coming back up is the issue."
+  },
+  {
+   "rx": "제(2|3|5|7|8|9|10|11|12)공학관|제 6공학관",
+   "t": "공학관 번호가 열두 개까지 가요. 오르막 위쪽 번호가 걸리면 마을버스부터 찾아요.",
+   "en": "The engineering halls go up to twelve. If my class is in a top-of-the-hill number, I look for the village bus first."
+  },
+  {
+   "rx": "사회관",
+   "t": "사회관 앞 계단은 수업 끝나면 토론이 이어지는 자리예요. 결론은 늘 다음 시간으로 미뤄져요.",
+   "en": "The steps outside the social sciences hall are where debates spill over after class. The conclusion always waits till next time."
+  },
+  {
+   "rx": "상학관",
+   "t": "상학관 엘리베이터 앞 줄을 보면 지금이 몇 교시 직전인지 알 수 있어요.",
+   "en": "From the line at the business hall elevator you can tell exactly which period is about to start."
+  },
+  {
+   "rx": "법학관",
+   "t": "법학관 열람실은 새벽에도 불이 켜져 있어요. 두꺼운 법전이 책상마다 탑처럼 쌓여요.",
+   "en": "The law hall reading room is lit even at dawn. Thick statute books stack like towers on every desk."
+  },
+  {
+   "rx": "약학관",
+   "t": "약학관 구관이랑 신관을 오가다 보면 학교 역사를 건너는 기분이에요.",
+   "en": "Going between the old and new pharmacy halls feels like crossing through the school's history."
+  },
+  {
+   "rx": "화학관|생물관|제1물리관",
+   "t": "자연대 건물들 사이 길은 실험 가운 입은 사람들 통로예요. 커피 들고 바삐 지나가요.",
+   "en": "The paths between the science halls belong to people in lab coats, coffee in hand, always in a hurry."
+  },
+  {
+   "rx": "예술관|음악관|조형관",
+   "t": "예술관 쪽은 밤에 오면 더 좋아요. 연습실 불빛이랑 악기 소리가 같이 새어 나와요.",
+   "en": "The arts side is better at night. Practice room lights and instrument sounds spill out together."
+  },
+  {
+   "rx": "경암체육관",
+   "t": "경암체육관에서 경기 있는 날은 응원 소리가 위쪽 건물까지 울려요.",
+   "en": "On game days at Gyeongam Gymnasium, the cheering echoes all the way up the hill."
+  },
+  {
+   "rx": "넉넉한터",
+   "t": "넉넉한터는 이름처럼 넓어요. 집회도 공연도 여기서 열려요.",
+   "en": "Neokneokhanteo is as roomy as its name says. Rallies and concerts both happen here."
+  },
+  {
+   "rx": "미리내 생태보호구역",
+   "t": "생태보호구역 안쪽은 새소리만 들려요. 캠퍼스 한가운데라는 게 믿기지 않아요.",
+   "en": "Inside the ecological reserve all you hear is birds. Hard to believe it's in the middle of campus."
+  },
+  {
+   "rx": "제1사범관|제2사범관",
+   "t": "사범관 강의실에선 교생 실습 이야기가 끝이 없어요. 다들 칠판 글씨 연습 중이에요.",
+   "en": "In the education halls the talk never leaves student teaching. Everyone's practicing their chalkboard handwriting."
+  },
+  {
+   "rx": "부산대학교 젊음의 거리",
+   "t": "젊음의 거리는 해 지면 더 밝아져요. 저녁 메뉴 고르다 한 바퀴 다 돌아요.",
+   "en": "The Street of Youth gets brighter after dark. I circle the whole thing just picking dinner."
   }
  ],
  "seasons": [

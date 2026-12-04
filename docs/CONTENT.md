@@ -21,3 +21,11 @@
 - 넉넉한터 줄임말 넉터: https://www.newsprime.co.kr/news/article/?no=751900
 - 동아리: 부산대 동아리 소개 JUMP https://www.pusan.ac.kr/kor/CMS/CirclesMgr/View.do?mCode=MN090&cic_seq=61 , 효원기우회 https://www.pusan.ac.kr/kor/CMS/CirclesMgr/View.do?mCode=MN090&cic_seq=52 (요리 칸은 확인 못 해 기본 천막)
 - 행사: https://www.wikitree.co.kr/articles/1137869
+
+## 다듬기 출처 (2026-12-04)
+
+| 내용 | 출처 |
+| --- | --- |
+| 웅비관 2009년 BTL 1,012명, 효원재 고시 준비생 304명, 기숙사 정원 3,852명(재학생 14%), 2005 밀양대 통합 승인과 2006-03 밀양캠퍼스 출범, 단과대학 1953년 6개와 2024년 15개 | 한국어 위키백과 「부산대학교」 https://ko.wikipedia.org/wiki/부산대학교 (2026-12-04 확인) |
+
+lore.json에 더한 near, talk 대사는 지어낸 분위기 문장이다(온천천, 광안리, 사직구장 같은 지역 이름만 실제).
