@@ -11,3 +11,11 @@
 | 2026년 대동제(5월 26~28일), 게임 속 이달의 행사 | https://philosophy.pusan.ac.kr/bbs/philosophy/1450/1440257/artclView.do |
 
 학교 공식 연혁 페이지로 한 번 더 대조하면 좋다. 틀린 것을 찾으면 facts.json과 이 표를 같이 고친다.
+
+## 이야기 길(tales.json)
+이야기 길과 명물 찾기(campus-tales.js)는 위 facts.json 출처에 아래 공개 자료를 더해 새로 썼다. 문장은 옮기지 않았다.
+- 사유의 길(대학본부, 미리내계곡, 박물관 별관, 생활환경관, 학생회관 순서): https://www.veritas-a.com/news/articleView.html?idxno=399953
+- 무지개문 진입로 1954년 1.6km, 2014년 등록문화재, 박물관 1956년 건물과 1956~1962년 피란 문화재 보관, 새벽뜰(옛 자연과학관 자리), 부마민주항쟁 10월 16일: https://ko.wikipedia.org/wiki/부산대학교
+- 시월광장 명명(2023년, 넉넉한터와 운동장 둘레), 10월 16일 대학 기념일: https://dhnews.co.kr/news/view/1065573209793501
+- 축제 이름 대동제(1985년부터)에서 피우리오(2026년)로, 이름 뜻: https://pdf.channelpnu.pusan.ac.kr/1658/16581658.pdf
+- 넉넉한터 줄임말 넉터: https://www.newsprime.co.kr/news/article/?no=751900

@@ -1,0 +1,156 @@
+{
+ "note": "학교 이야기 길과 명물 찾기(campus-tales.js). 공개 자료로 확인한 내용만, 실존 인물 이름 금지. 출처 docs/CONTENT.md 「이야기 길」.",
+ "trails": [
+  {
+   "id": "sayu",
+   "icon": "🌲",
+   "n": "사유의 길 따라 미리내로",
+   "intro": "대학본부에서 미리내계곡을 따라 학생회관까지 이어지는 산책로에 '사유의 길'이라는 이름이 붙었다. 금정산 물소리를 들으며 생각 한 줄 정리하고 가자.",
+   "xp": 70,
+   "steps": [
+    {
+     "at": {"near": "^대학본부$"},
+     "n": "대학본부",
+     "t": "사유의 길은 여기서 시작한다. 새로 놓은 돌계단을 내려가 인문관 쪽 건널목을 건너면 금방 숲 냄새가 난다.",
+     "en": {"n": "University Headquarters", "t": "The Path of Reflection starts here. Take the new stone steps down, cross toward the Humanities Hall, and soon you smell the woods."}
+    },
+    {
+     "at": {"area": "미리내", "near": "^건설관$"},
+     "n": "미리내계곡",
+     "t": "캠퍼스 한가운데로 금정산 계곡물이 흘러내린다. 미리내는 은하수의 옛말이다. 시험 기간에 여기 앉아 있으면 물소리가 머릿속 잡음을 조금 씻어 준다.",
+     "en": {"n": "Mirinae Valley", "t": "A Geumjeongsan stream runs right through the middle of campus. Mirinae is an old word for the Milky Way. Sit here during exams and the water rinses away a bit of the noise in your head."}
+    },
+    {
+     "at": {"near": "^박물관별관$"},
+     "n": "박물관 별관",
+     "t": "계곡 옆 길은 박물관 별관까지 이어진다. 1956년에 다 지은 이 건물이 박물관의 첫 집이었다.",
+     "en": {"n": "Museum Annex", "t": "The streamside path leads to the Museum Annex. Finished in 1956, this building was the museum's first home."}
+    },
+    {
+     "at": {"near": "^생활환경관$"},
+     "n": "숲길",
+     "t": "별관에서 생활환경관까지는 짧은 숲길이다. 수업 사이 십 분, 굳이 이쪽으로 돌아가는 사람이 은근히 많다.",
+     "en": {"n": "Forest Trail", "t": "From the annex to the Human Ecology Building is a short forest trail. Plenty of people quietly take this detour in the ten minutes between classes."}
+    },
+    {
+     "at": {"near": "^학생회관$"},
+     "n": "학생회관",
+     "t": "사유의 길 끝. 여기서 더 오르면 대운동장, 그 위로는 금정산 등산로다. 생각은 충분히 했으니 이제 밥 생각을 하자.",
+     "en": {"n": "Student Union", "t": "The end of the path. Climb further and you reach the stadium, then the Geumjeongsan hiking trail. Enough reflecting. Time to think about lunch."}
+    }
+   ],
+   "quiz": {
+    "q": "미리내계곡의 '미리내'는 무슨 뜻일까요?",
+    "o": ["은하수", "작은 시내", "물안개"],
+    "a": 0,
+    "en": {"q": "What does 'Mirinae' in Mirinae Valley mean?", "o": ["The Milky Way", "A small creek", "River mist"]}
+   },
+   "en": {"n": "Along the Path of Reflection", "intro": "The walk from the University Headquarters down Mirinae Valley to the Student Union is named the Path of Reflection. Listen to the Geumjeongsan stream and sort out one thought on the way."}
+  },
+  {
+   "id": "october",
+   "icon": "🕊️",
+   "n": "무지개문에서 시월광장까지",
+   "intro": "1946년 두 학부로 시작한 학교는 1955년 장전동으로 올라왔고, 1979년 10월 16일에는 부마민주항쟁이 이곳에서 시작됐다. 그 시간을 품은 자리들을 차례로 찾아가 보자.",
+   "xp": 80,
+   "steps": [
+    {
+     "at": {"spot": "gate", "c": [440, 282]},
+     "n": "무지개문",
+     "t": "1954년 온천장에서 이 문까지 1.6km 진입로가 뚫렸다. 알록달록한 아치는 2014년 등록문화재가 됐고, 사람들은 아직도 이 앞에서 입학 사진을 찍는다.",
+     "en": {"n": "Rainbow Gate", "t": "In 1954 a 1.6 km road was built from Oncheonjang to this gate. The colorful arch became registered heritage in 2014, and people still take their freshman photos here."}
+    },
+    {
+     "at": {"near": "^인문관$"},
+     "n": "인문관",
+     "t": "처음엔 본관이었다. 1991년 새 본관이 서면서 인문관이라는 이름을 얻었고, 무지개문과 함께 문화재가 됐다.",
+     "en": {"n": "Humanities Hall", "t": "It started out as the main building. When a new one went up in 1991 it became the Humanities Hall, and later heritage along with the Rainbow Gate."}
+    },
+    {
+     "at": {"near": "^박물관 A동$|^박물관별관$"},
+     "n": "대학 박물관",
+     "t": "1956년부터 1962년까지 이 학교가 피란 온 나라의 국보급 문화재를 맡아 지켰다. 박물관이 정식으로 문을 연 건 1964년 5월이다.",
+     "en": {"n": "University Museum", "t": "From 1956 to 1962 the school safeguarded national treasures that had been evacuated during the war. The museum officially opened in May 1964."}
+    },
+    {
+     "at": {"near": "^10\\.16기념관$"},
+     "n": "10.16기념관",
+     "t": "1979년 10월 16일, 이 학교 학생 수천 명이 거리로 나섰다. 학교는 그날을 대학 기념일로 정했고 건물 이름에도 새겼다.",
+     "en": {"n": "10.16 Memorial Hall", "t": "On October 16, 1979, thousands of students here took to the streets. The university made the day an official anniversary and carved it into this building's name."}
+    },
+    {
+     "at": {"spot": "plaza", "area": "^넉넉한터$"},
+     "n": "시월광장",
+     "t": "학생들이 줄여서 넉터라 부르는 마당이다. 항쟁 44주년이던 2023년, 넉터와 운동장 둘레에 시월광장이라는 새 이름이 붙었다.",
+     "en": {"n": "October Plaza", "t": "Students call this yard Neokteo for short. In 2023, the uprising's 44th anniversary, Neokteo and the area around the field were named October Plaza."}
+    }
+   ],
+   "quiz": {
+    "q": "10.16기념관의 이름은 무엇에서 왔을까요?",
+    "o": ["부마민주항쟁이 시작된 날", "개교기념일", "새 본관 준공일"],
+    "a": 0,
+    "en": {"q": "Where does the 10.16 Memorial Hall get its name?", "o": ["The day the Bu-Ma Democratic Protests began", "Founding Day", "The day the new main building opened"]}
+   },
+   "en": {"n": "From the Rainbow Gate to October Plaza", "intro": "Founded in 1946 with two faculties, the school climbed to Jangjeon-dong in 1955, and on October 16, 1979 the Bu-Ma Democratic Protests began here. Visit the places that hold that history."}
+  },
+  {
+   "id": "saebyeok",
+   "icon": "🌅",
+   "n": "새벽벌의 하루",
+   "intro": "학교 별칭 효원(曉原)은 '새벽 들판'이라는 뜻이다. 도서관도 잔디밭도 이 이름을 나눠 쓴다. 공부하고, 눕고, 먹고, 축제까지 가는 하루를 따라가 보자.",
+   "xp": 60,
+   "steps": [
+    {
+     "at": {"near": "^새벽벌도서관"},
+     "n": "새벽벌도서관",
+     "t": "효원을 우리말로 풀면 새벽벌이다. 시험 기간엔 이름 그대로 새벽부터 자리 잡으러 오는 사람들로 문 앞이 북적인다.",
+     "en": {"n": "Saebyeokbeol Library", "t": "Hyowon in native Korean is Saebyeokbeol, dawn field. During exams the name comes true: people line up at dawn to grab seats."}
+    },
+    {
+     "at": {"area": "^새벽뜰$"},
+     "n": "새벽뜰",
+     "t": "학교 초창기를 상징하던 자연과학관을 허문 자리에 만든 잔디 광장. 지금은 공강 시간에 누워 하늘 보는 자리다.",
+     "en": {"n": "Saebyeokddeul Lawn", "t": "A lawn made where the old Natural Science Hall, an early symbol of the school, once stood. Now it's where people lie down and stare at the sky between classes."}
+    },
+    {
+     "at": {"area": "^진리의 뜰$"},
+     "n": "진리의 뜰",
+     "t": "교훈은 진리, 자유, 봉사. 그 첫 낱말을 이름으로 가진 뜰이다. 오늘 진리는 못 찾아도 그늘은 찾을 수 있다.",
+     "en": {"n": "Garden of Truth", "t": "The motto is truth, freedom, service, and this garden is named for the first word. You may not find truth today, but you'll find shade."}
+    },
+    {
+     "at": {"near": "^금정회관$"},
+     "n": "금정회관",
+     "t": "점심때면 학생 식당 줄이 캠퍼스 오르막만큼 길어진다. 밥을 먹고 나면 그 오르막을 또 올라야 한다는 게 함정이다.",
+     "en": {"n": "Geumjeong Hall", "t": "At lunch the cafeteria line gets as long as the campus hill. The catch is that after eating, you have to climb that hill again."}
+    },
+    {
+     "at": {"spot": "field", "area": "^대운동장$"},
+     "n": "대운동장",
+     "t": "1985년부터 쓰던 대동제라는 축제 이름이 2026년 피우리오로 바뀌었다. 라틴어 '타오르다'에 학교 영문 첫 글자 P를 붙였고, 소리 내 읽으면 '피어나다'가 들린다.",
+     "en": {"n": "Main Stadium", "t": "The festival name Daedongje, used since 1985, changed to P:URIO in 2026. It joins the Latin for 'to burn' with the P of the school's English name, and said aloud it sounds like the Korean for 'to bloom'."}
+    }
+   ],
+   "quiz": {
+    "q": "2026년부터 부산대 축제가 새로 쓴 이름은?",
+    "o": ["피우리오", "효원축전", "새벽벌제"],
+    "a": 0,
+    "en": {"q": "What new name did the PNU festival take in 2026?", "o": ["P:URIO", "Hyowon Festival", "Saebyeokbeol Fest"]}
+   },
+   "en": {"n": "A Day at Dawn Field", "intro": "The school nickname Hyowon means dawn field, and the library and the lawn share the name. Follow a day of studying, lounging, eating and, finally, the festival."}
+  }
+ ],
+ "finds": [
+  {"id": "sanjini", "icon": "🦅", "n": "산지니 깃털", "d": "학교 독수리 산지니가 떨어뜨린 깃털. 오르막 위로 날아가는 산지니가 부럽다.", "at": {"near": "^대학본부$"}, "en": {"n": "Sanjini feather", "d": "A feather dropped by Sanjini, the school eagle. Must be nice to fly over the hill."}},
+  {"id": "rainbow", "icon": "🌈", "n": "무지개 타일 조각", "d": "무지개문 색을 닮은 작은 조각. 등록문화재는 건드리면 안 되니 이건 기념품 가게용이다.", "at": {"spot": "gate", "c": [440, 282]}, "en": {"n": "Rainbow tile chip", "d": "A small chip in the Rainbow Gate's colors. The real gate is protected heritage, so this one is strictly a souvenir."}},
+  {"id": "bus7", "icon": "🚌", "n": "7번 마을버스 손잡이", "d": "캠퍼스를 한 바퀴 도는 금정7번 버스. 오르막 앞에서 다리 대신 이 손잡이를 잡는 날이 많다.", "at": {"near": "^학생회관$"}, "en": {"n": "Bus 7 hand strap", "d": "From the Geumjeong 7 bus that loops campus. On hill days you grab this instead of trusting your legs."}},
+  {"id": "newspaper", "icon": "📰", "n": "부대신문", "d": "1954년에 창간한 학생 신문. 학교 소식은 여기서 제일 먼저 나온다.", "at": {"near": "^문창회관$"}, "en": {"n": "Budae Sinmun", "d": "The student paper, founded in 1954. School news shows up here first."}},
+  {"id": "pebble", "icon": "🪨", "n": "미리내 조약돌", "d": "계곡물에 반들반들해진 돌. 쥐고 있으면 마음이 차분해진다는 말이 있다.", "at": {"area": "미리내", "near": "^건설관$"}, "en": {"n": "Mirinae pebble", "d": "A stone polished smooth by the stream. They say holding it calms you down."}},
+  {"id": "relic", "icon": "🏺", "n": "피란 문화재 꼬리표", "d": "1956년부터 여섯 해 동안 박물관이 국보급 유물을 맡았던 시절을 떠올리게 하는 꼬리표 모형.", "at": {"near": "^박물관 A동$"}, "en": {"n": "Evacuated relic tag", "d": "A replica tag recalling the six years from 1956 when the museum kept national treasures safe."}},
+  {"id": "october16", "icon": "🎗️", "n": "시월 리본", "d": "10월 16일을 기억하는 리본. 기념 주간이면 시월광장에 패널 전시가 선다.", "at": {"near": "^10\\.16기념관$"}, "en": {"n": "October ribbon", "d": "A ribbon for October 16. During remembrance week, panel exhibits go up on October Plaza."}},
+  {"id": "wristband", "icon": "🎟️", "n": "피우리오 손목띠", "d": "봄 축제 입장 손목띠. 대동제에서 피우리오로 이름이 바뀐 첫해 것이다.", "at": {"spot": "plaza", "area": "^넉넉한터$"}, "en": {"n": "P:URIO wristband", "d": "A spring festival wristband from the first year the name changed from Daedongje to P:URIO."}},
+  {"id": "dewdrop", "icon": "💧", "n": "새벽 이슬", "d": "효원, 새벽 들판에 맺힌 이슬 한 방울. 1교시 수업 가는 길에만 보인다.", "at": {"area": "^새벽뜰$"}, "en": {"n": "Dawn dew", "d": "A drop of dew on the dawn field. You only see it on the way to a first period class."}},
+  {"id": "ticket", "icon": "🍚", "n": "학식 식권", "d": "점심 줄이 길어도 끝까지 버틴 사람에게 주는 상. 금정회관 식권 한 장.", "at": {"near": "^금정회관$"}, "en": {"n": "Cafeteria ticket", "d": "A reward for outlasting the lunch line. One Geumjeong Hall meal ticket."}},
+  {"id": "trailmap", "icon": "🥾", "n": "금정산 등산 지도", "d": "대운동장 위로 이어지는 등산로 지도. 주말엔 등산복 차림 이웃들이 캠퍼스를 지나간다.", "at": {"spot": "field", "area": "^대운동장$"}, "en": {"n": "Geumjeongsan trail map", "d": "A map of the trail that continues above the stadium. On weekends, neighbors in hiking gear pass through campus."}}
+ ]
+}
