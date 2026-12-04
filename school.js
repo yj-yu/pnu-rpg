@@ -193,7 +193,7 @@ Object.assign(window.SCHOOL, {
 
 /* school-landmarks: 대표 랜드마크(campus-landmarks.js가 읽는다). 자리는 OSM 노드와 길, 모양은 공개 자료 설명을 보고 단순화한 것 */
 window.SCHOOL.landmarks = [
- {"id": "gate", "kind": "gate", "style": "rainbow", "at": [440, 282], "name": ["무지개문", "Rainbow Gate"], "plate": ["부산대학교", "PUSAN NATIONAL UNIVERSITY"], "about": ["부산대 하면 떠오르는 무지개문. 알록달록한 아치를 지나면 캠퍼스가 시작돼요.", "The Rainbow Gate everyone pictures when they think of PNU. Walk under the colorful arch and campus begins."], "w": 18},
+ {"id": "gate", "kind": "gate", "style": "parts", "at": [440, 282], "name": ["무지개문", "Rainbow Gate"], "plate": ["부산대학교", "PUSAN NATIONAL UNIVERSITY"], "about": ["1957년 개교 10주년에 세운 옛 교문 무지개문이에요. 높이 12.3m, 폭 15.8m의 흰 곡선 아치로, 이름은 색이 아니라 무지개처럼 휜 모양에서 왔어요. 국가등록문화재예요.", "The Rainbow Gate, the old school gate built in 1957 for the 10th anniversary. It is a white curved arch 12.3 m high and 15.8 m wide, named for its rainbow-like curve rather than its colors, and is a registered national heritage site."], "w": 16, "parts": [{"t": "arc", "s": [7.9, 1.0, 1.6, 180], "p": [0, 0, 0], "c": "#f2f1ec"}, {"t": "arc", "s": [6.4, 0.7, 1.2, 150], "p": [0, 1.0, 0.2], "c": "#e6e4de"}, {"t": "box", "s": [1.8, 0.6, 2], "p": [7.1, 0.3, 0], "c": "#c9c6bc", "m": 1}, {"t": "plate", "s": [5, 0.8], "p": [0, 9.6, 0.82], "bg": "#f2f1ec", "fg": "#1f3e78"}]},
  {"id": "north", "kind": "gate", "style": "arch", "at": [336.5, -144.5], "name": ["부산대학교 북문", "PNU North Gate"], "plate": ["부산대학교", "PUSAN NATIONAL UNIVERSITY"], "about": ["금정산 쪽 북문. 기숙사와 산책로가 가까워요.", "The north gate toward Geumjeongsan, close to the dorms and hiking paths."]},
  {"id": "mascot", "kind": "animal", "at": [300, 205]}
 ];
