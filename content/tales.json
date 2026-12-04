@@ -292,5 +292,34 @@
     ]
    }
   }
+ ],
+ "clubs": [
+  {
+   "n": "밴드 동아리 해모수",
+   "d": "기수가 서른 넘게 이어진 밴드. 정기공연 앞둔 주에는 동아리방 불이 늦게까지 켜져 있다.",
+   "en": {
+    "n": "Band club Haemosu",
+    "d": "A band now past its thirtieth generation of members. The week before the regular concert, the club room lights stay on late."
+   }
+  },
+  null,
+  {
+   "n": "사진예술연구회",
+   "d": "1956년에 생겨 2016년에 60주년 사진전을 열었다. 출사 다녀온 날은 사진 고르느라 말이 없다.",
+   "en": {
+    "n": "Photographic Art Society",
+    "d": "Founded in 1956, it marked its 60th year with an exhibition in 2016. After a shooting trip, everyone goes quiet picking their best frames."
+   }
+  },
+  null,
+  {
+   "n": "천문 동아리 안드로메다",
+   "d": "맑은 밤이면 망원경을 메고 별을 쫓아 나선다.",
+   "en": {
+    "n": "Astronomy club Andromeda",
+    "d": "On clear nights they carry telescopes out to chase the stars."
+   }
+  },
+  null
  ]
 }
