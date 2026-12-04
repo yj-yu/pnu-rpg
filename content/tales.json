@@ -152,5 +152,145 @@
   {"id": "dewdrop", "icon": "💧", "n": "새벽 이슬", "d": "효원, 새벽 들판에 맺힌 이슬 한 방울. 1교시 수업 가는 길에만 보인다.", "at": {"area": "^새벽뜰$"}, "en": {"n": "Dawn dew", "d": "A drop of dew on the dawn field. You only see it on the way to a first period class."}},
   {"id": "ticket", "icon": "🍚", "n": "학식 식권", "d": "점심 줄이 길어도 끝까지 버틴 사람에게 주는 상. 금정회관 식권 한 장.", "at": {"near": "^금정회관$"}, "en": {"n": "Cafeteria ticket", "d": "A reward for outlasting the lunch line. One Geumjeong Hall meal ticket."}},
   {"id": "trailmap", "icon": "🥾", "n": "금정산 등산 지도", "d": "대운동장 위로 이어지는 등산로 지도. 주말엔 등산복 차림 이웃들이 캠퍼스를 지나간다.", "at": {"spot": "field", "area": "^대운동장$"}, "en": {"n": "Geumjeongsan trail map", "d": "A map of the trail that continues above the stadium. On weekends, neighbors in hiking gear pass through campus."}}
+ ],
+ "folks": [
+  {
+   "id": "mirinae_senior",
+   "icon": "💧",
+   "n": "미리내 계곡 단골 선배",
+   "role": "시험 공부가 막히면 계곡에 발 담그러 오는 3학년",
+   "at": {
+    "area": "미리내",
+    "near": "^건설관$"
+   },
+   "trail": "sayu",
+   "find": "pebble",
+   "lines": [
+    "어, 너도 머리 식히러 왔어? 여기 앉아 봐.",
+    "미리내가 은하수의 옛말이래. 금정산에서 내려온 물이 캠퍼스 한복판을 지나가는 거지.",
+    "물소리 듣고 있으면 머릿속 잡음이 좀 씻겨. 내 기분 탓은 아닐 거야.",
+    "반들반들한 조약돌 하나 주워 가. 그리고 대학본부부터 사유의 길로 쭉 걸어 봐."
+   ],
+   "en": {
+    "n": "Mirinae stream regular",
+    "role": "A junior who soaks their feet in the stream when studying stalls",
+    "lines": [
+     "Oh, you came to cool your head too? Sit down.",
+     "Mirinae is an old word for the Milky Way. Water from Geumjeongsan runs right through the middle of campus.",
+     "Listen to the water and some of the noise in your head washes out. I don't think that's just me.",
+     "Pick up a smooth pebble. Then walk the Path of Reflection from the University Headquarters."
+    ]
+   }
+  },
+  {
+   "id": "october_reporter",
+   "icon": "📰",
+   "n": "시월 기획 학생 기자",
+   "role": "10.16 기념 주간 기사를 쓰는 학보사 기자",
+   "at": {
+    "near": "^10\\.16기념관$"
+   },
+   "trail": "october",
+   "find": "october16",
+   "lines": [
+    "안녕하세요. 시월 기획 기사 취재 중이에요.",
+    "1979년 10월 16일, 이 학교 학생 수천 명이 거리로 나섰어요. 학교는 그날을 대학 기념일로 정했고요.",
+    "넉터 둘레 이름이 시월광장이 된 것도 2023년, 항쟁 44주년 때였어요.",
+    "기념관 근처에 시월 리본이 떨어져 있을 거예요. 무지개문부터 천천히 걸어 보시면 기사보다 잘 보여요."
+   ],
+   "en": {
+    "n": "October feature reporter",
+    "role": "A student paper reporter writing the 10.16 memorial week story",
+    "lines": [
+     "Hello. I'm reporting an October feature.",
+     "On October 16, 1979, thousands of students here took to the streets. The school made that day a university memorial day.",
+     "The grounds around Neokteo were named October Plaza in 2023, the 44th anniversary of the uprising.",
+     "There should be an October ribbon near the memorial hall. Walk slowly from the Rainbow Gate and you'll see more than any article shows."
+    ]
+   }
+  },
+  {
+   "id": "geumjeong_fresh",
+   "icon": "🍱",
+   "n": "금정회관 줄 서는 새내기",
+   "role": "점심마다 학식 줄 끝을 찾아 헤매는 1학년",
+   "at": {
+    "near": "^금정회관$"
+   },
+   "trail": "saebyeok",
+   "find": "ticket",
+   "lines": [
+    "저 지금 줄 끝 찾는 중이에요. 오늘도 오르막만큼 길어요.",
+    "밥 먹고 나면 그 오르막을 또 올라가야 해요. 그래서 꼭꼭 씹어 먹어요.",
+    "근데 끝까지 버티면 식권 한 장이 꼭 상장 같아요. 혹시 바닥에 떨어진 거 보이면 주워 가세요."
+   ],
+   "en": {
+    "n": "Geumjeong Hall freshman in line",
+    "role": "A freshman searching for the end of the cafeteria line every lunchtime",
+    "lines": [
+     "I'm looking for the end of the line. It's as long as the hill again today.",
+     "After eating, you have to climb that hill again. So I chew slowly.",
+     "But if you hold out, the meal ticket feels like an award. If you spot one on the floor, take it."
+    ]
+   }
+  },
+  {
+   "id": "piurio_crew",
+   "icon": "🔥",
+   "n": "피우리오 준비단원",
+   "role": "봄 축제 무대를 세우는 축제 준비단 학생",
+   "at": {
+    "spot": "plaza",
+    "area": "^넉넉한터$"
+   },
+   "find": "wristband",
+   "lines": [
+    "이 손목띠 좀 봐요. 축제 이름이 피우리오로 바뀐 첫해 거예요!",
+    "1985년부터 대동제였는데 2026년에 바꿨어요. 라틴어 '타오르다'에 학교 영문 첫 글자 P를 붙였대요.",
+    "소리 내서 읽어 봐요. 피어나다, 들리죠? 이름 짓느라 회의 진짜 많이 했다던데.",
+    "남는 손목띠 하나가 이 근처 어디 굴러갔어요. 찾으면 그냥 가져요."
+   ],
+   "en": {
+    "n": "Piurio festival crew",
+    "role": "A student on the crew that builds the spring festival stage",
+    "lines": [
+     "Look at this wristband. It's from the first year the festival was renamed Piurio!",
+     "It was Daedongje from 1985, then changed in 2026. They took the Latin for 'to blaze' and added P, the school's English initial.",
+     "Say it out loud. You hear 'to bloom' in Korean, right? I heard naming it took a lot of meetings.",
+     "A spare wristband rolled off somewhere around here. If you find it, keep it."
+    ]
+   }
+  },
+  {
+   "id": "rainbow_photo",
+   "icon": "📷",
+   "n": "무지개문 사진 동아리",
+   "role": "입학 철마다 무지개문 앞에서 사진을 찍어 주는 동아리 회원",
+   "at": {
+    "spot": "gate",
+    "c": [
+     440,
+     282
+    ]
+   },
+   "trail": "october",
+   "find": "rainbow",
+   "lines": [
+    "한 장 찍어 드릴까요? 여기가 입학 사진 명당이에요.",
+    "1954년에 온천장에서 이 문까지 1.6km 길이 뚫렸대요. 그때부터 다들 여기서 찍었겠죠.",
+    "알록달록한 아치는 2014년에 등록문화재가 됐어요. 그래서 기대거나 낙서하면 안 돼요.",
+    "문 색을 닮은 작은 타일 조각이 근처에 있어요. 그건 주워도 괜찮은 거예요."
+   ],
+   "en": {
+    "n": "Rainbow Gate photo club member",
+    "role": "A club member who takes entrance photos at the Rainbow Gate every spring",
+    "lines": [
+     "Want me to take one? This is the best spot for entrance photos.",
+     "In 1954 a 1.6 km road was opened from Oncheonjang to this gate. People must have posed here ever since.",
+     "The colorful arch became a registered cultural heritage in 2014, so no leaning or graffiti.",
+     "There's a little tile piece in the gate's colors nearby. That one you can pick up."
+    ]
+   }
+  }
  ]
 }
