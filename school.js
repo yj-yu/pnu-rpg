@@ -212,5 +212,5 @@ window.SCHOOL.shuttle = Object.assign({ name: ["금정7 마을버스", "Geumjeon
 ] }, window.SCHOOL.shuttle || {});
 // 지역 메뉴(학식 버프 메뉴에 더해짐): [한국어, English, 아이콘, 속도 배수, 초]
 window.SCHOOL.menu = [["돼지국밥", "Pork and rice soup", "🍲", 1.14, 190], ["밀면", "Busan wheat noodles", "🍜", 1.18, 100]];
-// school-facades: 건물 외벽 종류(campus-facades.js가 읽는다). 근거: 위키백과에 옛 본관(지금 인문관)과 초기 건물이 김중업의 모더니즘 콘크리트 작품, 1991년 새 본관, 새벽벌도서관은 2000년대 신축. 나머지는 섞기(자료 적음)
-window.SCHOOL.facades = { mix: {ribbon:.55, brick:.25, stone:.1, glass:.1}, names: [["^인문관$","ribbon"], ["대학본부","stone"], ["새벽벌도서관","glass"], ["중앙도서관","stone"], ["박물관","stone"]], tint: {ribbon:"#f3efe6"} };
+// school-facades: 건물 외벽 종류(campus-facades.js가 읽는다). 근거: 위키백과에 옛 본관(지금 인문관)과 초기 건물이 김중업의 모더니즘 콘크리트 작품, 1991년 새 본관, 새벽벌도서관은 2000년대 신축. 나머지는 섞기(자료 적음) 로드뷰(2026-12-04): 기계관 쪽은 흰 칠 고층 콘크리트에 띠창, 필로티.
+window.SCHOOL.facades = { mix: {ribbon:.55, brick:.2, stone:.1, glass:.15}, names: [["^인문관$","ribbon"], ["대학본부","stone"], ["새벽벌도서관","glass"], ["중앙도서관","stone"], ["박물관","stone"]], tint: {ribbon:"#f4f4f2"} };
