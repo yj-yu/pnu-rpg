@@ -145,14 +145,14 @@
     5
    ],
    "icon": "🎉",
-   "t": "대동제",
-   "en": "Daedongje festival",
+   "t": "피우리오",
+   "en": "Piurio festival",
    "hint": "학생회관 쪽 부스 구경하고 간식 하나 사기",
    "hintEn": "Browse the booths by the Student Union and grab a snack",
    "rx": "학생회관|금정회관|문창회관|샛벌회관",
    "xp": 70,
-   "say": "축제 주간엔 오르막도 사람에 밀려 저절로 올라가요.",
-   "sayEn": "In festival week, the crowd practically carries you up the hill."
+   "say": "축제 이름이 대동제에서 피우리오로 바뀌었어도, 사람에 밀려 오르막을 저절로 올라가는 건 그대로예요.",
+   "sayEn": "The festival went from Daedongje to Piurio, but the crowd still carries you up the hill like always."
   },
   {
    "id": "final",
@@ -232,5 +232,70 @@
    "say": "졸업 사진은 꼭 인문관 앞에서 찍고 싶어요. 오르막은 마지막이니까요.",
    "sayEn": "I want my graduation photo in front of the Humanities Hall. It's the last climb, after all."
   }
- ]
+ ],
+ "fortune": {
+  "lines": [
+   {
+    "t": "7번 마을버스가 정류장에 서는 순간 딱 맞춰 도착한다.",
+    "en": "You reach the stop the very second Bus 7 pulls in."
+   },
+   {
+    "t": "오르막 끝에서 한숨 돌리면 금정산 바람이 땀을 식혀 준다.",
+    "en": "Catch your breath at the top of the hill and a Geumjeongsan breeze cools you down."
+   },
+   {
+    "t": "금정회관 학식 줄이 오늘은 계단까지 안 내려온다.",
+    "en": "Today the Geumjeong Hall lunch line doesn't spill down the stairs."
+   },
+   {
+    "t": "미리내 계곡 물소리가 생각을 정리해 준다. 쓸 만한 아이디어 하나 건진다.",
+    "en": "The sound of Mirinae stream sorts your thoughts. You'll land one good idea."
+   },
+   {
+    "t": "새벽벌도서관 창가 자리가 비어 있다. 일찍 올라간 보람이 있다.",
+    "en": "A window seat at Saebyeokbeol Library is free. Worth the early climb."
+   },
+   {
+    "t": "무지개문 앞에서 찍은 사진이 오늘 제일 잘 나온다.",
+    "en": "Your photo at the Rainbow Gate turns out to be the best one today."
+   }
+  ],
+  "items": [
+   {
+    "i": "🚌",
+    "n": "7번 마을버스 교통카드",
+    "en": {
+     "n": "Bus 7 transit card"
+    }
+   },
+   {
+    "i": "🦅",
+    "n": "산지니 열쇠고리",
+    "en": {
+     "n": "Sanjini keyring"
+    }
+   },
+   {
+    "i": "📰",
+    "n": "부대신문 한 부",
+    "en": {
+     "n": "A copy of the Budae Sinmun"
+    }
+   },
+   {
+    "i": "🌈",
+    "n": "무지개문 엽서",
+    "en": {
+     "n": "Rainbow Gate postcard"
+    }
+   },
+   {
+    "i": "🔥",
+    "n": "피우리오 손목띠",
+    "en": {
+     "n": "Piurio wristband"
+    }
+   }
+  ]
+ }
 }

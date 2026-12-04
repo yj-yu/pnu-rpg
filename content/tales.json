@@ -141,17 +141,17 @@
   }
  ],
  "finds": [
-  {"id": "sanjini", "icon": "🦅", "n": "산지니 깃털", "d": "학교 독수리 산지니가 떨어뜨린 깃털. 오르막 위로 날아가는 산지니가 부럽다.", "at": {"near": "^대학본부$"}, "en": {"n": "Sanjini feather", "d": "A feather dropped by Sanjini, the school eagle. Must be nice to fly over the hill."}},
-  {"id": "rainbow", "icon": "🌈", "n": "무지개 타일 조각", "d": "무지개문 색을 닮은 작은 조각. 등록문화재는 건드리면 안 되니 이건 기념품 가게용이다.", "at": {"spot": "gate", "c": [440, 282]}, "en": {"n": "Rainbow tile chip", "d": "A small chip in the Rainbow Gate's colors. The real gate is protected heritage, so this one is strictly a souvenir."}},
-  {"id": "bus7", "icon": "🚌", "n": "7번 마을버스 손잡이", "d": "캠퍼스를 한 바퀴 도는 금정7번 버스. 오르막 앞에서 다리 대신 이 손잡이를 잡는 날이 많다.", "at": {"near": "^학생회관$"}, "en": {"n": "Bus 7 hand strap", "d": "From the Geumjeong 7 bus that loops campus. On hill days you grab this instead of trusting your legs."}},
-  {"id": "newspaper", "icon": "📰", "n": "부대신문", "d": "1954년에 창간한 학생 신문. 학교 소식은 여기서 제일 먼저 나온다.", "at": {"near": "^문창회관$"}, "en": {"n": "Budae Sinmun", "d": "The student paper, founded in 1954. School news shows up here first."}},
-  {"id": "pebble", "icon": "🪨", "n": "미리내 조약돌", "d": "계곡물에 반들반들해진 돌. 쥐고 있으면 마음이 차분해진다는 말이 있다.", "at": {"area": "미리내", "near": "^건설관$"}, "en": {"n": "Mirinae pebble", "d": "A stone polished smooth by the stream. They say holding it calms you down."}},
-  {"id": "relic", "icon": "🏺", "n": "피란 문화재 꼬리표", "d": "1956년부터 여섯 해 동안 박물관이 국보급 유물을 맡았던 시절을 떠올리게 하는 꼬리표 모형.", "at": {"near": "^박물관 A동$"}, "en": {"n": "Evacuated relic tag", "d": "A replica tag recalling the six years from 1956 when the museum kept national treasures safe."}},
-  {"id": "october16", "icon": "🎗️", "n": "시월 리본", "d": "10월 16일을 기억하는 리본. 기념 주간이면 시월광장에 패널 전시가 선다.", "at": {"near": "^10\\.16기념관$"}, "en": {"n": "October ribbon", "d": "A ribbon for October 16. During remembrance week, panel exhibits go up on October Plaza."}},
-  {"id": "wristband", "icon": "🎟️", "n": "피우리오 손목띠", "d": "봄 축제 입장 손목띠. 대동제에서 피우리오로 이름이 바뀐 첫해 것이다.", "at": {"spot": "plaza", "area": "^넉넉한터$"}, "en": {"n": "P:URIO wristband", "d": "A spring festival wristband from the first year the name changed from Daedongje to P:URIO."}},
-  {"id": "dewdrop", "icon": "💧", "n": "새벽 이슬", "d": "효원, 새벽 들판에 맺힌 이슬 한 방울. 1교시 수업 가는 길에만 보인다.", "at": {"area": "^새벽뜰$"}, "en": {"n": "Dawn dew", "d": "A drop of dew on the dawn field. You only see it on the way to a first period class."}},
-  {"id": "ticket", "icon": "🍚", "n": "학식 식권", "d": "점심 줄이 길어도 끝까지 버틴 사람에게 주는 상. 금정회관 식권 한 장.", "at": {"near": "^금정회관$"}, "en": {"n": "Cafeteria ticket", "d": "A reward for outlasting the lunch line. One Geumjeong Hall meal ticket."}},
-  {"id": "trailmap", "icon": "🥾", "n": "금정산 등산 지도", "d": "대운동장 위로 이어지는 등산로 지도. 주말엔 등산복 차림 이웃들이 캠퍼스를 지나간다.", "at": {"spot": "field", "area": "^대운동장$"}, "en": {"n": "Geumjeongsan trail map", "d": "A map of the trail that continues above the stadium. On weekends, neighbors in hiking gear pass through campus."}}
+  {"id": "sanjini", "icon": "🦅", "n": "산지니 깃털", "d": "학교 독수리 산지니가 떨어뜨린 깃털. 오르막 위로 날아가는 산지니가 부럽다.", "h": "오르막 위, 학교 살림을 맡은 건물 근처", "at": {"near": "^대학본부$"}, "en": {"n": "Sanjini feather", "d": "A feather dropped by Sanjini, the school eagle. Must be nice to fly over the hill.", "h": "Up the hill, near the building that runs the school"}},
+  {"id": "rainbow", "icon": "🌈", "n": "무지개 타일 조각", "d": "무지개문 색을 닮은 작은 조각. 등록문화재는 건드리면 안 되니 이건 기념품 가게용이다.", "h": "알록달록한 아치가 선 학교 어귀", "at": {"spot": "gate", "c": [440, 282]}, "en": {"n": "Rainbow tile chip", "d": "A small chip in the Rainbow Gate's colors. The real gate is protected heritage, so this one is strictly a souvenir.", "h": "At the campus entrance with the colorful arch"}},
+  {"id": "bus7", "icon": "🚌", "n": "7번 마을버스 손잡이", "d": "캠퍼스를 한 바퀴 도는 금정7번 버스. 오르막 앞에서 다리 대신 이 손잡이를 잡는 날이 많다.", "h": "캠퍼스를 도는 버스가 서는 학생 건물 앞", "at": {"near": "^학생회관$"}, "en": {"n": "Bus 7 hand strap", "d": "From the Geumjeong 7 bus that loops campus. On hill days you grab this instead of trusting your legs.", "h": "Outside the student building where the campus bus stops"}},
+  {"id": "newspaper", "icon": "📰", "n": "부대신문", "d": "1954년에 창간한 학생 신문. 학교 소식은 여기서 제일 먼저 나온다.", "h": "학생 기자들이 드나드는 회관 근처", "at": {"near": "^문창회관$"}, "en": {"n": "Budae Sinmun", "d": "The student paper, founded in 1954. School news shows up here first.", "h": "Near the hall where student reporters come and go"}},
+  {"id": "pebble", "icon": "🪨", "n": "미리내 조약돌", "d": "계곡물에 반들반들해진 돌. 쥐고 있으면 마음이 차분해진다는 말이 있다.", "h": "은하수 이름을 단 물줄기 바위틈", "at": {"area": "미리내", "near": "^건설관$"}, "en": {"n": "Mirinae pebble", "d": "A stone polished smooth by the stream. They say holding it calms you down.", "h": "Between the rocks of a stream named after the Milky Way"}},
+  {"id": "relic", "icon": "🏺", "n": "피란 문화재 꼬리표", "d": "1956년부터 여섯 해 동안 박물관이 국보급 유물을 맡았던 시절을 떠올리게 하는 꼬리표 모형.", "h": "나라의 보물을 맡아 지켰던 전시관 근처", "at": {"near": "^박물관 A동$"}, "en": {"n": "Evacuated relic tag", "d": "A replica tag recalling the six years from 1956 when the museum kept national treasures safe.", "h": "Near the museum that once guarded national treasures"}},
+  {"id": "october16", "icon": "🎗️", "n": "시월 리본", "d": "10월 16일을 기억하는 리본. 기념 주간이면 시월광장에 패널 전시가 선다.", "h": "가을 어느 하루를 기억하는 기념관 앞", "at": {"near": "^10\\.16기념관$"}, "en": {"n": "October ribbon", "d": "A ribbon for October 16. During remembrance week, panel exhibits go up on October Plaza.", "h": "Outside a hall built to remember one autumn day"}},
+  {"id": "wristband", "icon": "🎟️", "n": "피우리오 손목띠", "d": "봄 축제 입장 손목띠. 대동제에서 피우리오로 이름이 바뀐 첫해 것이다.", "h": "넉터라고 줄여 부르는 넓은 마당", "at": {"spot": "plaza", "area": "^넉넉한터$"}, "en": {"n": "P:URIO wristband", "d": "A spring festival wristband from the first year the name changed from Daedongje to P:URIO.", "h": "The wide yard everyone shortens to Neokteo"}},
+  {"id": "dewdrop", "icon": "💧", "n": "새벽 이슬", "d": "효원, 새벽 들판에 맺힌 이슬 한 방울. 1교시 수업 가는 길에만 보인다.", "h": "옛 과학관을 허문 자리의 잔디밭", "at": {"area": "^새벽뜰$"}, "en": {"n": "Dawn dew", "d": "A drop of dew on the dawn field. You only see it on the way to a first period class.", "h": "The lawn where the old science hall once stood"}},
+  {"id": "ticket", "icon": "🍚", "n": "학식 식권", "d": "점심 줄이 길어도 끝까지 버틴 사람에게 주는 상. 금정회관 식권 한 장.", "h": "점심 줄이 오르막만큼 긴 식당 앞", "at": {"near": "^금정회관$"}, "en": {"n": "Cafeteria ticket", "d": "A reward for outlasting the lunch line. One Geumjeong Hall meal ticket.", "h": "Outside the cafeteria whose line is as long as the hill"}},
+  {"id": "trailmap", "icon": "🥾", "n": "금정산 등산 지도", "d": "대운동장 위로 이어지는 등산로 지도. 주말엔 등산복 차림 이웃들이 캠퍼스를 지나간다.", "h": "산으로 이어지는 등산로 아래 트랙", "at": {"spot": "field", "area": "^대운동장$"}, "en": {"n": "Geumjeongsan trail map", "d": "A map of the trail that continues above the stadium. On weekends, neighbors in hiking gear pass through campus.", "h": "The track at the foot of the mountain trail"}}
  ],
  "folks": [
   {
@@ -171,6 +171,10 @@
     "물소리 듣고 있으면 머릿속 잡음이 좀 씻겨. 내 기분 탓은 아닐 거야.",
     "반들반들한 조약돌 하나 주워 가. 그리고 대학본부부터 사유의 길로 쭉 걸어 봐."
    ],
+   "after": [
+    "학생회관까지 갔다 왔어? 그 길 이름이 왜 사유의 길인지 이제 알겠지.",
+    "장마 끝나고 한 번 와 봐. 계곡물이 불어서 소리가 두 배야."
+   ],
    "en": {
     "n": "Mirinae stream regular",
     "role": "A junior who soaks their feet in the stream when studying stalls",
@@ -179,6 +183,10 @@
      "Mirinae is an old word for the Milky Way. Water from Geumjeongsan runs right through the middle of campus.",
      "Listen to the water and some of the noise in your head washes out. I don't think that's just me.",
      "Pick up a smooth pebble. Then walk the Path of Reflection from the University Headquarters."
+    ],
+    "after": [
+     "You made it to the Student Union? Now you know why they call it the Path of Reflection.",
+     "Come back after the rainy season. The stream swells and the sound doubles."
     ]
    }
   },
@@ -198,6 +206,10 @@
     "넉터 둘레 이름이 시월광장이 된 것도 2023년, 항쟁 44주년 때였어요.",
     "기념관 근처에 시월 리본이 떨어져 있을 거예요. 무지개문부터 천천히 걸어 보시면 기사보다 잘 보여요."
    ],
+   "after": [
+    "시월광장까지 다 걸으셨네요. 방금 걸은 길이 제 이번 호 기사 동선이랑 똑같아요.",
+    "10월 16일 기념 주간에 다시 오세요. 넉터에 패널이 서면 같은 길이 다르게 읽혀요."
+   ],
    "en": {
     "n": "October feature reporter",
     "role": "A student paper reporter writing the 10.16 memorial week story",
@@ -206,6 +218,10 @@
      "On October 16, 1979, thousands of students here took to the streets. The school made that day a university memorial day.",
      "The grounds around Neokteo were named October Plaza in 2023, the 44th anniversary of the uprising.",
      "There should be an October ribbon near the memorial hall. Walk slowly from the Rainbow Gate and you'll see more than any article shows."
+    ],
+    "after": [
+     "You walked all the way to October Plaza. That's the exact route of my next article.",
+     "Come back for the October 16 memorial week. With the panels up on Neokteo, the same path reads differently."
     ]
    }
   },
@@ -224,6 +240,10 @@
     "밥 먹고 나면 그 오르막을 또 올라가야 해요. 그래서 꼭꼭 씹어 먹어요.",
     "근데 끝까지 버티면 식권 한 장이 꼭 상장 같아요. 혹시 바닥에 떨어진 거 보이면 주워 가세요."
    ],
+   "after": [
+    "대운동장까지? 밥 먹고 그 오르막을 또 올라간 거야? 존경해.",
+    "5월에 피우리오 열리면 저기가 무대야. 그 주 학식 줄은 각오하고."
+   ],
    "en": {
     "n": "Geumjeong Hall freshman in line",
     "role": "A freshman searching for the end of the cafeteria line every lunchtime",
@@ -231,6 +251,10 @@
      "I'm looking for the end of the line. It's as long as the hill again today.",
      "After eating, you have to climb that hill again. So I chew slowly.",
      "But if you hold out, the meal ticket feels like an award. If you spot one on the floor, take it."
+    ],
+    "after": [
+     "All the way to the Grand Field? You climbed that hill again after lunch? Respect.",
+     "When Piurio opens in May, that's where the stage goes. Brace yourself for the lunch lines that week."
     ]
    }
   },
@@ -281,6 +305,10 @@
     "알록달록한 아치는 2014년에 등록문화재가 됐어요. 그래서 기대거나 낙서하면 안 돼요.",
     "문 색을 닮은 작은 타일 조각이 근처에 있어요. 그건 주워도 괜찮은 거예요."
    ],
+   "after": [
+    "시월광장까지 다녀왔구나. 무지개문에서 찍은 사진이랑 끝에서 찍은 사진, 표정이 좀 다를걸?",
+    "3월 입학 철에 또 와. 무지개문 앞에 꽃다발 든 사람들이 줄을 서."
+   ],
    "en": {
     "n": "Rainbow Gate photo club member",
     "role": "A club member who takes entrance photos at the Rainbow Gate every spring",
@@ -289,6 +317,10 @@
      "In 1954 a 1.6 km road was opened from Oncheonjang to this gate. People must have posed here ever since.",
      "The colorful arch became a registered cultural heritage in 2014, so no leaning or graffiti.",
      "There's a little tile piece in the gate's colors nearby. That one you can pick up."
+    ],
+    "after": [
+     "You made it to October Plaza. Compare your photo at the Rainbow Gate with the last one. Different face, right?",
+     "Come back in March when the freshmen arrive. People with bouquets line up at the Rainbow Gate."
     ]
    }
   }

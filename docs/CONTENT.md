@@ -20,3 +20,4 @@
 - 축제 이름 대동제(1985년부터)에서 피우리오(2026년)로, 이름 뜻: https://pdf.channelpnu.pusan.ac.kr/1658/16581658.pdf
 - 넉넉한터 줄임말 넉터: https://www.newsprime.co.kr/news/article/?no=751900
 - 동아리: 부산대 동아리 소개 JUMP https://www.pusan.ac.kr/kor/CMS/CirclesMgr/View.do?mCode=MN090&cic_seq=61 , 효원기우회 https://www.pusan.ac.kr/kor/CMS/CirclesMgr/View.do?mCode=MN090&cic_seq=52 (요리 칸은 확인 못 해 기본 천막)
+- 행사: https://www.wikitree.co.kr/articles/1137869
