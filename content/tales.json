@@ -325,6 +325,69 @@
     "n": "From Mountain Water to Ships",
     "intro": "Water from Geumjeongsan behind campus becomes the Oncheoncheon, flows into the Suyeong River and then the sea. The ships that sail at the end of that water are tested first in a long tank on campus. Follow it from mountain to stream to ship."
    }
+  },
+  {
+   "id": "metro1",
+   "icon": "🚇",
+   "n": "부산 첫 지하철이 학교 앞에 서던 날",
+   "intro": "부산 도시철도 1호선은 1985년 여름 처음 달렸다. 첫 구간 안에 부산대역과 장전역이 들어 있었다. 정문에서 역까지 걸으며 학교 앞 길이 어떻게 바뀌었는지 따라가 보자.",
+   "xp": 70,
+   "steps": [
+    {
+     "at": {
+      "poi": "^장전역$"
+     },
+     "n": "장전역",
+     "t": "1호선 계획은 1979년에 시작했고, 1981년 6월 13일 범내골과 노포 사이 공사를 시작했다. 장전역은 그 첫 구간 안에 있다.",
+     "en": {
+      "n": "Jangjeon Station",
+      "t": "Planning for Line 1 began in 1979, and work on the Beomnaegol to Nopo section started on June 13, 1981. Jangjeon Station sits inside that first section."
+     }
+    },
+    {
+     "at": {
+      "poi": "^부산대학교정문$|^부산대정문$"
+     },
+     "n": "정문 앞",
+     "t": "1985년 7월 19일 범내골에서 범어사까지 첫 구간이 문을 열었다. 버스로 오던 학생들이 이날부터 지하철을 타고 정문 아래에 내릴 수 있게 되었다.",
+     "en": {
+      "n": "Main Gate",
+      "t": "On July 19, 1985 the first section from Beomnaegol to Beomeosa opened. From that day students who had come by bus could ride the subway and get off just below the main gate."
+     }
+    },
+    {
+     "at": {
+      "area": "^부산대학교 젊음의 거리$"
+     },
+     "n": "젊음의 거리",
+     "t": "역과 정문 사이 골목은 서점, 카페, 밥집이 줄지은 젊음의 거리가 되었다. 1호선은 그 뒤 남쪽으로 늘어 2017년 다대포해수욕장까지 닿았고, 지금은 40.5km에 역이 40개다.",
+     "en": {
+      "n": "Street of Youth",
+      "t": "The lanes between the station and the gate became the Street of Youth, lined with bookshops, cafes and restaurants. Line 1 later grew south, reaching Dadaepo Beach in 2017, and now runs 40.5 km with 40 stations."
+     }
+    }
+   ],
+   "quiz": {
+    "q": "부산 도시철도 1호선 첫 구간이 문을 연 해는?",
+    "o": [
+     "1985년",
+     "1979년",
+     "1994년"
+    ],
+    "a": 0,
+    "en": {
+     "q": "In what year did the first section of Busan Metro Line 1 open?",
+     "o": [
+      "1985",
+      "1979",
+      "1994"
+     ]
+    }
+   },
+   "en": {
+    "n": "The Day Busan's First Subway Reached the Gate",
+    "intro": "Busan Metro Line 1 first ran in the summer of 1985, and its first section already included Pusan National University and Jangjeon stations. Walk from the gate toward the station and see how the street in front of campus changed."
+   }
   }
  ],
  "finds": [
