@@ -165,6 +165,21 @@
    "rx": "부산대학교 젊음의 거리",
    "t": "젊음의 거리는 해 지면 더 밝아져요. 저녁 메뉴 고르다 한 바퀴 다 돌아요.",
    "en": "The Street of Youth gets brighter after dark. I circle the whole thing just picking dinner."
+  },
+  {
+   "rx": "새벽벌도서관",
+   "t": "기말 기간에 책 추천 한 줄만 읽으려다가 읽을 책 목록이 길어졌어요.",
+   "en": "I meant to read one recommendation during finals. Now my reading list is longer."
+  },
+  {
+   "rx": "^운죽정$",
+   "t": "책 한 권 들고 쉬기 좋은 곳이에요. 오늘은 페이지보다 커피가 더 빨리 줄어요.",
+   "en": "A nice place for a break with a book. Today my coffee disappears faster than the pages."
+  },
+  {
+   "rx": "^금정회관$",
+   "t": "책 얘기하다 보면 점심시간이 금방 끝나요. 결말은 말하지 않기로 했어요.",
+   "en": "Lunch flies by when we talk about books. No spoilers, we agreed."
   }
  ],
  "seasons": [
@@ -370,6 +385,13 @@
     "n": "피우리오 손목띠",
     "en": {
      "n": "Piurio wristband"
+    }
+   },
+   {
+    "i": "📖",
+    "n": "효원 추천도서 책갈피",
+    "en": {
+     "n": "Hyowon book recommendation bookmark"
     }
    }
   ]
